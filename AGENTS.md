@@ -1,6 +1,17 @@
 # Axiom Force website
 
-React and Vite site for Axiom Force and Drift Circuit. Project facts are in `.kiro/steering/` and `README.md`.
+React and Vite site for Axiom Force and Drift Circuit. Project facts are in `docs/agents/` and `README.md`.
+
+## Skills (mandatory before every edit)
+
+Read and apply the relevant installed skills before editing anything, including documentation, tests and configuration. Recheck when the work changes.
+
+1. Start with `router` (Awesome GameDev Agent Skills), then read the engine, discipline and genre skills it picks.
+2. Apply the matching Claude Code Game Studios workflow (for example `code-review`, `qa-plan`, `design-review`).
+3. Music, lyrics and audio work: the `acestep` skills. 3D motion synthesis and retargeting: `motionbricks`.
+4. Add the Elephant-Goldfish (`egm-*`) skills on every task, and the Docker, PostgreSQL, SpriteCook or `app-store-compliance` skills when the work touches those.
+
+Skills are in your agent's user folder (`~/.claude/skills`, `~/.agents/skills`, `~/.gemini/config/skills`, `~/.gemini/antigravity-cli/skills`, `~/.kiro/skills`) or its plugins. If a required skill cannot be read, say so before continuing. Skills never authorize commits, pushes, exports or paid generation.
 
 ## Hard rules
 
@@ -10,15 +21,15 @@ React and Vite site for Axiom Force and Drift Circuit. Project facts are in `.ki
 - **Secrets:** never open, print, copy or commit `.env` files, keys or licence files. Do not send project files to outside services.
 - Never stop containers the owner started. Do not run `wsl --install`.
 - Document every class and method you write, in the code.
-- After editing code or assets, run the tests in `.kiro/steering/tech.md` and report failures honestly.
+- After editing code or assets, run the tests in `docs/agents/tech.md` and report failures honestly.
 - Use plain English. Say what is wrong or unverified before what works.
-- Read the relevant installed skills before editing (start with the `router` skill).
+- Follow the skill rule above before every edit.
 - When this repository sits inside the shared workspace, also follow `../AGENTS.md` and update `../HANDOFF.md` and `../MEMORY.MD`.
 
 ## Project facts (every agent)
 
-The files in `.kiro/steering/` are plain Markdown and are the single source of project facts for all agents, not only Kiro.
+The files in `docs/agents/` are plain Markdown and are the single source of project facts for all agents.
 
 - Read `product.md`, `tech.md` and `structure.md` there before starting work.
-- `.kiro/steering/accounts.md` before changing `src/api/**/*`, `src/auth/**/*`, `src/context/**/*`, `src/components/AccountAccess.jsx`, `src/pages/BrowserAuth.jsx`
-- `.kiro/steering/art.md` before changing `public/**/*`, `spritecook-assets.json`
+- `docs/agents/accounts.md` before changing `src/api/**/*`, `src/auth/**/*`, `src/context/**/*`, `src/components/AccountAccess.jsx`, `src/pages/BrowserAuth.jsx`
+- `docs/agents/art.md` before changing `public/**/*`, `spritecook-assets.json`

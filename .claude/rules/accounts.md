@@ -7,4 +7,4 @@ paths:
   - "src/pages/BrowserAuth.jsx"
 ---
 
-Before changing these files, read and follow `.kiro/steering/accounts.md`.
+Before changing these files, read and follow `docs/agents/accounts.md`.

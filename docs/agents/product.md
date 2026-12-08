@@ -1,7 +1,3 @@
----
-inclusion: always
----
-
 # Product
 
 - Localized player site (17 languages) for Axiom Force and Axiom Force: Drift Circuit.

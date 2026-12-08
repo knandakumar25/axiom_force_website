@@ -1,8 +1,3 @@
----
-inclusion: fileMatch
-fileMatchPattern: ["src/api/**/*", "src/auth/**/*", "src/context/**/*", "src/components/AccountAccess.jsx", "src/pages/BrowserAuth.jsx"]
----
-
 # Sign-in boundaries
 
 - API tokens are kept in memory only (`api/tokens.js`). Do not persist them.

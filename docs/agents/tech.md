@@ -1,7 +1,3 @@
----
-inclusion: always
----
-
 # Technology and commands
 
 - React, Vite, served by Nginx in Docker. Clerk for sign-in. The accounts API lives in the game repository (`../axiom_force_unity/accounts/`).
