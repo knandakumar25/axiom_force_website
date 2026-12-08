@@ -53,7 +53,7 @@ export function AxiomForceGame() {
   </div>;
 }
 
-/** Show the racer’s current status and planned circuits without implying availability. */
+/** Show what the racing prototype contains and its circuits, without implying that it can be downloaded. */
 export function DriftCircuitGame() {
   const { t } = useTranslation();
   return <div className="showcase-page home-content">
@@ -62,11 +62,11 @@ export function DriftCircuitGame() {
       <h1>{gameTitles['drift-circuit']}</h1>
       <div lang="en" dir="ltr" className="racing-copy">
         <p>A 3D arcade kart racer set in Los Angeles in 2157. Drift to build boost, choose shortcuts, and time your power-ups.</p>
-        <p>Development is at the outline stage. The Unity project contains the base 3D template. The first planned playable build is a Little Tokyo–Skyport time trial with ordered checkpoints, safe resets, and a finish result.</p>
+        <p>A playable prototype is in development, with eight circuits, time trials with ghosts, quick races, split screen for up to four players, and early online rooms. There is no public download yet.</p>
       </div>
     </header>
     <section lang="en" dir="ltr" className="racing-copy">
-      <h2>Planned circuits</h2>
+      <h2>Circuits</h2>
       <div className="circuit-cups">
         {cups.map(([cup, tracks]) => (
           <section key={cup}>
