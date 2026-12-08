@@ -14,3 +14,11 @@ React and Vite site for Axiom Force and Drift Circuit. Project facts are in `.ki
 - Use plain English. Say what is wrong or unverified before what works.
 - Read the relevant installed skills before editing (start with the `router` skill).
 - When this repository sits inside the shared workspace, also follow `../AGENTS.md` and update `../HANDOFF.md` and `../MEMORY.MD`.
+
+## Project facts (every agent)
+
+The files in `.kiro/steering/` are plain Markdown and are the single source of project facts for all agents, not only Kiro.
+
+- Read `product.md`, `tech.md` and `structure.md` there before starting work.
+- `.kiro/steering/accounts.md` before changing `src/api/**/*`, `src/auth/**/*`, `src/context/**/*`, `src/components/AccountAccess.jsx`, `src/pages/BrowserAuth.jsx`
+- `.kiro/steering/art.md` before changing `public/**/*`, `spritecook-assets.json`
