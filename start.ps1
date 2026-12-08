@@ -4,7 +4,7 @@ Starts the game's database and accounts API, then builds and starts the shared s
 .PARAMETER GameRoot
 Folder with the accounts compose.yaml. Defaults to axiom_force_unity/accounts beside this checkout.
 #>
-param([string]$GameRoot = (Join-Path (Split-Path $PSScriptRoot) 'axiom_force_unityccounts'))
+param([string]$GameRoot = (Join-Path (Split-Path $PSScriptRoot) 'axiom_force_unity\accounts'))
 
 $ErrorActionPreference = 'Stop'
 $game = (Resolve-Path -LiteralPath $GameRoot).Path

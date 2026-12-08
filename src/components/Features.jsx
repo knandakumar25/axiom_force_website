@@ -45,9 +45,8 @@ const FEATURES = [
 ];
 
 const TECH = [
-  { name: 'Godot 4.6', descKey: 'engine' },
+  { name: 'Unity 6', descKey: 'engine' },
   { name: 'C# / .NET 8', descKey: 'logic' },
-  { name: 'GDScript', descKey: 'scripting' },
   { name: 'SQLite', descKey: 'persistence' },
   { name: 'Ink Runtime', descKey: 'narrative_engine' },
   { name: 'MSBuild', descKey: 'build' },
