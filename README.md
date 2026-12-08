@@ -6,16 +6,16 @@ prototype plan and the eight candidate circuits.
 
 ## Local development
 
-1. Keep the original Axiom Force checkout next to this repository. Its local
-   `.env` configures Express, PostgreSQL and the Clerk development issuer.
+1. Keep the game repository (`axiom_force_unity`) next to this one. The ignored
+   `accounts/.env` there configures Express, PostgreSQL and the Clerk development issuer.
 2. Copy `.env.example` to `.env` here and set the **publishable** Clerk development
-   key that matches the original API. The Clerk secret stays in the original
-   repository's ignored `.env`. Docker excludes local env files from this build.
-3. Run `./start.ps1`. Use `-GameRoot` to point to a different original checkout.
+   key that matches that API. The Clerk secret stays in `accounts/.env`.
+   Docker excludes local env files from this build.
+3. Run `./start.ps1`. Use `-GameRoot` to point to a different accounts folder.
    It waits for the database and API, then starts the site at
    [http://localhost:5173](http://localhost:5173).
 
-Nginx proxies `/api/` to the original Express API through the
+Nginx proxies `/api/` to the game's Express API through the
 `axiom-force-shared-website` network. The racing backend remains a separate local
 development service. Use `docker compose stop website` here to stop the site
 alone. Use `docker compose down` in this checkout before tearing down the
@@ -50,7 +50,7 @@ original Compose network.
 Build and start with `./start.ps1`, then run `docker compose run --rm playwright`
 for the public portal, locale, same-origin API and client refresh checks.
 See [browser instructions](playwright/README.md) for isolated Clerk and account
-verification. The original checkout owns the game and Express unit suites.
+verification. The game repository owns the game and Express unit suites.
 
 The application has no access/refresh credential persistence. Clerk's own existing session
 handling remains responsible for public sign-in. Password API settings retain their mailed-code

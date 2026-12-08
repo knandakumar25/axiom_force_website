@@ -1,0 +1,24 @@
+# Secrets, keys and licences
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.lic
+*.ulf
+*.alf
+unity-license/
+services-config.json
+
+# Database dumps and backups
+backups/
+*.dump
+
+node_modules/
+dist/
+playwright-report/
+test-results/
