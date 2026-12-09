@@ -6,15 +6,15 @@ prototype plan and the eight candidate circuits.
 
 ## Local development
 
-1. Keep the game repository (`axiom_force_unity`) next to this one. The ignored
-   `accounts/.env` there configures Express, PostgreSQL and the Clerk development issuer.
+1. Keep the game repository (`axiom_force_unity`) next to this one, or pass its `accounts` folder to `start.ps1 -GameRoot`. The ignored
+   `accounts/.env` there configures the Django API, PostgreSQL and the Clerk development issuer.
 2. Copy `.env.example` to `.env` here and set the **publishable** Clerk development
    key that matches that API. The Clerk secret stays in `accounts/.env`.
 3. Run `./start.ps1`. Use `-GameRoot` to point to a different accounts folder.
    It starts the API and then the site at
    [http://localhost:5173](http://localhost:5173).
 
-`vite preview` proxies `/api/` to the game's Express API on port 8000 (see
+`vite preview` proxies `/api/` to the game's Django API on port 8000 (see
 `vite.config.js`). The racing backend remains a separate local development service.
 Stop the site and API with `Stop-Process` on the process ids `start.ps1` prints.
 
@@ -47,7 +47,7 @@ Stop the site and API with `Stop-Process` on the process ids `start.ps1` prints.
 Build and start with `./start.ps1`, then run `./smoke.ps1`
 for the public portal, locale, same-origin API and client refresh checks.
 See [browser instructions](playwright/README.md) for isolated Clerk and account
-verification. The game repository owns the game and Express unit suites.
+verification. The game repository owns the game and Django unit suites.
 
 The application has no access/refresh credential persistence. Clerk's own existing session
 handling remains responsible for public sign-in. Password API settings retain their mailed-code
