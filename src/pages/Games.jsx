@@ -20,6 +20,32 @@ const cups = [
   ]],
 ];
 
+// World Tour circuits are generated from the road style named here; keep the names in step with the
+// racing repository's WorldCircuits.cs.
+const styleBlurbs = {
+  harbour: 'Quayside hairpins and a harbour bridge reward a clean line.',
+  coastal: 'A cliff-edge sea road with fast sweepers and blind headlands.',
+  canal: 'Bridges and canal banks link short, twisting streets.',
+  riverside: 'Embankment straights and river bridges favour late braking.',
+  island: 'A crater-rim and lagoon road with long, flowing climbs.',
+  hillside: 'Stepped hairpins climb through old quarters and drop back down.',
+  mountain: 'A high pass with a mountain tunnel and steep, winding climbs.',
+  desert: 'Open dunes and market lanes with fast, rocky corners.',
+  grid: 'A dense street grid with an underpass and sharp city blocks.',
+  plateau: 'A wide upland run with a gorge bridge and long drift arcs.',
+};
+const worldTour = [
+  ['Europe Cup', [['Monaco Harbour Hairpins', 'harbour'], ['Amalfi Coast Road', 'coastal'], ['Eifel Forest Ring', 'mountain'], ['Lisbon Tram Hills', 'hillside'], ['Edinburgh Old Town Run', 'hillside']]],
+  ['North America Cup', [['New York Avenue Grid', 'grid'], ['Pacific Coast Highway', 'coastal'], ['Mexico City Zocalo', 'grid'], ['Vancouver Seawall', 'harbour'], ['Chicago Riverwalk', 'riverside']]],
+  ['South America Cup', [['Rio Corcovado Descent', 'hillside'], ['Buenos Aires Costanera', 'riverside'], ['Cartagena Walled City', 'coastal'], ['Lima Cliff Road', 'coastal'], ['Santiago Andes Pass', 'mountain']]],
+  ['Africa Cup', [['Cairo Pyramid Road', 'desert'], ["Cape Town Chapman's Drive", 'coastal'], ['Marrakech Medina Loop', 'desert'], ['Lagos Lagoon Bridges', 'canal'], ['Nairobi Savanna Run', 'plateau']]],
+  ['Middle East Cup', [['Dubai Marina Night', 'grid'], ['Istanbul Bosphorus Dash', 'canal'], ['Doha Corniche', 'harbour'], ['Petra Canyon Run', 'desert'], ['Tashkent Silk Road', 'plateau']]],
+  ['South Asia Cup', [['Mumbai Marine Drive', 'coastal'], ['Delhi Lutyens Circuit', 'grid'], ['Colombo Galle Face', 'harbour'], ['Kathmandu Valley Climb', 'mountain'], ['Dhaka River Ghats', 'riverside']]],
+  ['East Asia Cup', [['Singapore Marina Bay', 'harbour'], ['Seoul Han River', 'riverside'], ['Shanghai Bund Night', 'grid'], ['Bangkok Canal Rush', 'canal'], ['Hanoi Lake Loop', 'canal']]],
+  ['Oceania Cup', [['Sydney Harbour Bridge', 'harbour'], ['Auckland Volcano Rim', 'island'], ['Reykjavik Lava Fields', 'plateau'], ['Honolulu Diamond Head', 'island'], ['Hobart Mount Wellington', 'mountain']]],
+].map(([cup, tracks]) => [cup, tracks.map(([name, style]) => [name, styleBlurbs[style]])]);
+cups.push(...worldTour);
+
 /** Link to each title in the visitor's current locale. */
 export function GameSelector() {
   const base = useLocalePath();
@@ -62,7 +88,7 @@ export function DriftCircuitGame() {
       <h1>{gameTitles['drift-circuit']}</h1>
       <div lang="en" dir="ltr" className="racing-copy">
         <p>A 3D arcade kart racer set in Los Angeles in 2157. Drift to build boost, choose shortcuts, and time your power-ups.</p>
-        <p>A playable prototype is in development, with eight circuits, time trials with ghosts, quick races, split screen for up to four players, and early online rooms. There is no public download yet.</p>
+        <p>A playable prototype is in development, with 48 circuits in ten cups, including a World Tour of real-world cities, time trials with ghosts, quick races, split screen for up to four players, and early online rooms. There is no public download yet.</p>
       </div>
     </header>
     <section lang="en" dir="ltr" className="racing-copy">
