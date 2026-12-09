@@ -7,6 +7,7 @@ import LanguageSelector from '../translations/LanguageSelector';
 import { useLanguage } from '../translations/LanguageContext';
 import TitleLogo from './TitleLogo';
 import { useLocalePath } from './Showcase';
+import { gameTitles } from '../pages/gameTitles';
 
 export default function Navbar() {
   const { t } = useTranslation();
@@ -25,7 +26,9 @@ export default function Navbar() {
     document.addEventListener('keydown', close);
     return () => document.removeEventListener('keydown', close);
   }, [open]);
-  const links = <>{['home', 'gameplay', 'squad', 'faq'].map(key => <NavLink key={key} end={key === 'home'} to={`${base}${key === 'home' ? '' : `/${key}`}`}>{t(`showcase.${key}`)}</NavLink>)}</>;
+  const links = <>{['home', 'gameplay', 'squad', 'faq'].map(key => <NavLink key={key} end={key === 'home'} to={`${base}${key === 'home' ? '' : `/${key}`}`}>{t(`showcase.${key}`)}</NavLink>)}
+    {/* The racing game's page was only reachable from a selector far down the home page. */}
+    <NavLink to={`${base}/games/drift-circuit`}>{gameTitles['drift-circuit']}</NavLink></>;
   const account = <><SignedIn><NavLink to={`${base}/account`}>{t('showcase.account')}</NavLink><UserButton afterSignOutUrl={base} /></SignedIn><SignedOut><NavLink to={`${base}/login${suffix}`}>{t('showcase.login')}</NavLink><NavLink className="button secondary" to={`${base}/signup${suffix}`}>{t('showcase.signup')}</NavLink></SignedOut></>;
   return <header className="site-header"><a className="skip-link" href="#main-content">{t('showcase.skip')}</a><nav aria-label={t('showcase.menu')}>
     <NavLink className="brand" to={base}><TitleLogo lang={selectedLanguage} className="nav-logo" /></NavLink>

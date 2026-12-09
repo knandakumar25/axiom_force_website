@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { useLanguage } from '../translations/LanguageContext';
 import TitleLogo from '../components/TitleLogo';
 import { GameSelector } from './Games';
+import { gameTitles } from './gameTitles';
 import { SquadPreview, Questions, useLocalePath } from '../components/Showcase';
 export default function Home() {
   const { t } = useTranslation();
@@ -12,7 +13,7 @@ export default function Home() {
     <section className="showcase-hero">
       <figure className="hero-art"><img src="/images/showcase/city_base.png" width="1920" height="1080" alt="" fetchPriority="high" /><figcaption>{t('showcase.art')}</figcaption></figure>
       <div className="hero-copy"><p className="eyebrow">{t('showcase.inDevelopment')} · 2157</p><h1><TitleLogo lang={selectedLanguage} className="hero-logo" fetchPriority="high" /></h1><p className="hero-intro">{t('showcase.intro')}</p>
-        <div className="actions"><Link className="button" to={`${base}/gameplay`}>{t('showcase.explore')} <span aria-hidden="true">↗</span></Link><Link className="button secondary" to={`${base}/squad`}>{t('showcase.meet')}</Link></div>
+        <div className="actions"><Link className="button" to={`${base}/gameplay`}>{t('showcase.explore')} <span aria-hidden="true">↗</span></Link><Link className="button secondary" to={`${base}/squad`}>{t('showcase.meet')}</Link><Link className="button secondary" to={`${base}/games/drift-circuit`}>{gameTitles['drift-circuit']}</Link></div>
       </div>
     </section>
     <div className="showcase-page home-content">
