@@ -1,6 +1,6 @@
 /** Real API contracts for password accounts, with mail captured by the isolated test server. */
 const { test, expect } = require('@playwright/test');
-const backend = 'http://axiom-force-api:8002';
+const backend = 'http://127.0.0.1:8002';
 test.setTimeout(120000);
 
 test('password login, mailed 2FA lifecycle, email change and refresh revocation', async ({ request }) => {

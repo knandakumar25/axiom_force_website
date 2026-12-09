@@ -10,16 +10,13 @@ prototype plan and the eight candidate circuits.
    `accounts/.env` there configures Express, PostgreSQL and the Clerk development issuer.
 2. Copy `.env.example` to `.env` here and set the **publishable** Clerk development
    key that matches that API. The Clerk secret stays in `accounts/.env`.
-   Docker excludes local env files from this build.
 3. Run `./start.ps1`. Use `-GameRoot` to point to a different accounts folder.
-   It waits for the database and API, then starts the site at
+   It starts the API and then the site at
    [http://localhost:5173](http://localhost:5173).
 
-Nginx proxies `/api/` to the game's Express API through the
-`axiom-force-shared-website` network. The racing backend remains a separate local
-development service. Use `docker compose stop website` here to stop the site
-alone. Use `docker compose down` in this checkout before tearing down the
-original Compose network.
+`vite preview` proxies `/api/` to the game's Express API on port 8000 (see
+`vite.config.js`). The racing backend remains a separate local development service.
+Stop the site and API with `Stop-Process` on the process ids `start.ps1` prints.
 
 ## Boundaries
 
@@ -47,7 +44,7 @@ original Compose network.
 
 ## Verification
 
-Build and start with `./start.ps1`, then run `docker compose run --rm playwright`
+Build and start with `./start.ps1`, then run `./smoke.ps1`
 for the public portal, locale, same-origin API and client refresh checks.
 See [browser instructions](playwright/README.md) for isolated Clerk and account
 verification. The game repository owns the game and Express unit suites.

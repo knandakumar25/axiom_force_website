@@ -4,7 +4,7 @@ const { clerkSetup, setupClerkTestingToken, clerk } = require('@clerk/testing/pl
 const { createClerkClient } = require('@clerk/backend');
 
 const base = process.env.BASE_URL || 'http://website';
-const backend = 'http://axiom-force-api:8002';
+const backend = 'http://127.0.0.1:8002';
 const users = [];
 let client;
 test.describe.configure({ mode: 'default' });
