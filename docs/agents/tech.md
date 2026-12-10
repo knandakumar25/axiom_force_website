@@ -8,4 +8,6 @@ npm run build                                 # compiles the site
 ./smoke.ps1                                   # browser checks, after start.ps1
 ```
 
+Run only the checks the change affects; run everything only when the owner asks.
+
 `playwright/README.md` covers the isolated Clerk and account checks.
