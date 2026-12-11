@@ -94,7 +94,7 @@ figcaption { font-size: 14px; color: var(--muted); margin-block-start: .75rem; }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
 .notice { border-inline-start: 3px solid var(--cyan); background: var(--panel); padding: 1rem; margin-block: 1rem; }
 [role=alert] { color: #ffb5ae; }
-/* Existing onboarding and Clerk panels share the readable form baseline. */
+/* Auth panels share the readable form baseline. */
 #main-content input,#main-content select,#main-content label,#main-content button { font-family: inherit; font-size: max(14px, 1em); }
 #main-content form { max-width: 100%; }
 #main-content .font-mono { font-family: inherit; }
