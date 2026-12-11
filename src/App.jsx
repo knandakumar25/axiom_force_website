@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { LanguageProvider, useLanguage } from './translations/LanguageContext';
@@ -15,13 +15,9 @@ import Gameplay from './pages/Gameplay';
 import Squad from './pages/Squad';
 import TechHub from './pages/TechHub';
 import DesignSystem from './pages/DesignSystem';
-import BrowserAuth from './pages/BrowserAuth';
-import Onboarding from './pages/Onboarding';
+import EpicCallback from './pages/EpicCallback';
 import Login from './pages/Login';
-import Signup from './pages/Signup';
-import TwoFactor from './pages/TwoFactor';
 import Account from './pages/Account';
-import DeleteAccount from './pages/DeleteAccount';
 import FAQ from './pages/FAQ';
 import AccountAccess from './components/AccountAccess';
 
@@ -36,10 +32,11 @@ function MainLayout() {
   const location = useLocation();
   const { t, i18n } = useTranslation();
   const previousPath = useRef(location.pathname);
+
   useEffect(() => {
-    const page = location.pathname.includes('/auth/browser-confirm') ? 'signin' : location.pathname === '/onboarding' ? 'onboarding' : location.pathname.endsWith('/account/2fa') ? 'security' : location.pathname.endsWith('/account/delete') ? 'deleteAccount' : location.pathname.split('/')[2] || 'home';
-    const titleKey = ({ 'tech-hub': 'development', login: 'login', signup: 'signup', account: 'account', signin: 'signinQ' })[page] || page;
-    const title = page === 'design-system' ? t('nav.design_system') : page === 'deleteAccount' ? t('account.delete_title') : t(`showcase.${titleKey}`, t('showcase.account'));
+    const page = location.pathname === '/auth/epic/callback' ? 'login' : location.pathname.split('/')[2] || 'home';
+    const titleKey = ({ 'tech-hub': 'development', login: 'login', account: 'account' })[page] || page;
+    const title = page === 'design-system' ? t('nav.design_system') : t(`showcase.${titleKey}`, t('showcase.account'));
     const game = page === 'games' ? gameTitles[location.pathname.split('/')[3]] : null;
     document.title = game || `${title} | AXIOM FORCE`;
     if (previousPath.current !== location.pathname) {
@@ -48,6 +45,7 @@ function MainLayout() {
       previousPath.current = location.pathname;
     }
   }, [location.pathname, i18n.language, t]);
+
   return (
     <div className="site-shell">
       <Navbar />
@@ -63,21 +61,9 @@ function MainLayout() {
           <Route path="/:locale/design-system" element={<DesignSystem />} />
           <Route path="/:locale/faq" element={<FAQ />} />
           <Route path="/:locale/login/*" element={<Login />} />
-          <Route path="/:locale/signup/*" element={<Signup />} />
           <Route path="/:locale/account" element={<AccountAccess><Account /></AccountAccess>} />
-          <Route path="/:locale/account/2fa" element={<AccountAccess><TwoFactor /></AccountAccess>} />
-          {/* Account deletion; also the web deletion address for the Play listing (2026-11-18). */}
-          <Route path="/:locale/account/delete" element={<AccountAccess><DeleteAccount /></AccountAccess>} />
-          <Route path="/auth/browser-confirm" element={<BrowserAuth />} />
-          {/*
-            Registered BARE, not under /:locale. LocaleRedirect matches the "*"
-            catch-all and does <Navigate to={`/${locale}`} replace />, which
-            discards window.location.search -- so a locale-prefixed onboarding
-            URL would silently drop ?token= and render a blank form with no
-            error. (The same trap is already swallowing the ?access= query on
-            the OAuth /auth-callback redirects.)
-          */}
-          <Route path="/onboarding" element={<Onboarding />} />
+          {/* Registered bare so LocaleRedirect does not strip ?code=...&state=... */}
+          <Route path="/auth/epic/callback" element={<EpicCallback />} />
           <Route path="*" element={<LocaleRedirect />} />
         </Routes>
       </main>
