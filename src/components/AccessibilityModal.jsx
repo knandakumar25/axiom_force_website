@@ -58,7 +58,7 @@ export default function AccessibilityModal({ isOpen, onClose }) {
               {t('accessibility.commitment_title', '// Our Commitment')}
             </h3>
             <p>
-              {t('accessibility.commitment_text', 'Axiom Force is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying relevant accessibility standards (WCAG 2.1 Level AA).')}
+              {t('accessibility.commitment_text', 'Wardline 2157 is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying relevant accessibility standards (WCAG 2.1 Level AA).')}
             </p>
           </section>
 
@@ -87,7 +87,7 @@ export default function AccessibilityModal({ isOpen, onClose }) {
               {t('accessibility.conformance_title', '// Conformance Status')}
             </h3>
             <p>
-              {t('accessibility.conformance_text', 'The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. Axiom Force is partially conformant with WCAG 2.1 Level AA standards.')}
+              {t('accessibility.conformance_text', 'The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. Wardline 2157 is partially conformant with WCAG 2.1 Level AA standards.')}
             </p>
           </section>
 
@@ -96,7 +96,7 @@ export default function AccessibilityModal({ isOpen, onClose }) {
               {t('accessibility.feedback_title', '// Feedback & Support')}
             </h3>
             <p>
-              {t('accessibility.feedback_text', 'We welcome your feedback on the accessibility of Axiom Force. If you encounter accessibility barriers or need assistance, please contact our support team:')}
+              {t('accessibility.feedback_text', 'We welcome your feedback on the accessibility of Wardline 2157. If you encounter accessibility barriers or need assistance, please contact our support team:')}
             </p>
             <div className="mt-3 p-3 bg-primary-container/10 border border-primary-container/30 rounded text-sm font-mono text-primary-container">
               Email: accessibility@axiomforce-game.com

@@ -1,5 +1,5 @@
-/** Display titles used by game pages, the home selector and browser tabs. */
+/** Display titles for the two game pages, keyed by route slug. */
 export const gameTitles = {
-  'axiom-force': 'Axiom Force',
-  'drift-circuit': 'Axiom Force: Drift Circuit',
+  'axiom-force': 'Wardline 2157',
+  'drift-circuit': 'Wardline: Circuit 2157',
 };

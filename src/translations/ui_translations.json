@@ -20,7 +20,7 @@
                            "logout":  "LOGOUT"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "A 2D action platformer set in Los Angeles in 2157."
                         },
                "modal":  {
@@ -150,7 +150,7 @@
                "accessibility":  {
                                      "title":  "Accessibility Statement",
                                      "commitment_title":  "// Our Commitment",
-                                     "commitment_text":  "Axiom Force is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying relevant accessibility standards (WCAG 2.1 Level AA).",
+                                     "commitment_text":  "Wardline 2157 is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying relevant accessibility standards (WCAG 2.1 Level AA).",
                                      "features_title":  "// Accessibility Features",
                                      "feature_keyboard_title":  "Keyboard Navigation:",
                                      "feature_keyboard_desc":  "Full keyboard accessibility across the website and in-game UI with clear focus indicators and customizable keybindings.",
@@ -161,9 +161,9 @@
                                      "feature_screen_reader_title":  "Screen Reader Ready:",
                                      "feature_screen_reader_desc":  "Structured with semantic HTML5 elements, descriptive alt text for game graphics, and ARIA labels.",
                                      "conformance_title":  "// Conformance Status",
-                                     "conformance_text":  "The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. Axiom Force is partially conformant with WCAG 2.1 Level AA standards.",
+                                     "conformance_text":  "The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. Wardline 2157 is partially conformant with WCAG 2.1 Level AA standards.",
                                      "feedback_title":  "// Feedback \u0026 Support",
-                                     "feedback_text":  "We welcome your feedback on the accessibility of Axiom Force. If you encounter accessibility barriers or need assistance, please contact our support team:",
+                                     "feedback_text":  "We welcome your feedback on the accessibility of Wardline 2157. If you encounter accessibility barriers or need assistance, please contact our support team:",
                                      "close":  "Close Statement"
                                  },
                "auth":  {
@@ -262,7 +262,7 @@
                                 "skip":  "Skip to content",
                                 "close":  "Close",
                                 "releaseQ":  "When will the game be available?",
-                                "releaseA":  "Axiom Force is in development. A release date has not been announced.",
+                                "releaseA":  "Wardline 2157 is in development. A release date has not been announced.",
                                 "platformsQ":  "Which platforms will the game be released on?",
                                 "platformsA":  "Release platforms have not been confirmed.",
                                 "accountQ":  "What is an account for?",
@@ -384,7 +384,7 @@
                            "logout":  "CERRAR SESIÓN"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Un juego de acción y plataformas en 2D ambientado en Los Ángeles en 2157."
                         },
                "modal":  {
@@ -513,7 +513,7 @@
                "accessibility":  {
                                      "title":  "Declaración de Accesibilidad",
                                      "commitment_title":  "// Nuestro Compromiso",
-                                     "commitment_text":  "Axiom Force se compromete a garantizar la accesibilidad digital para personas con discapacidad. Mejoramos continuamente la experiencia del usuario para todos y aplicamos los estándares de accesibilidad pertinentes (WCAG 2.1 Nivel AA).",
+                                     "commitment_text":  "Wardline 2157 se compromete a garantizar la accesibilidad digital para personas con discapacidad. Mejoramos continuamente la experiencia del usuario para todos y aplicamos los estándares de accesibilidad pertinentes (WCAG 2.1 Nivel AA).",
                                      "features_title":  "// Características de Accesibilidad",
                                      "feature_keyboard_title":  "Navegación por Teclado:",
                                      "feature_keyboard_desc":  "Accesibilidad completa mediante teclado en todo el sitio web y la interfaz del juego, con indicadores de foco claros y atajos personalizables.",
@@ -524,9 +524,9 @@
                                      "feature_screen_reader_title":  "Compatible con Lectores de Pantalla:",
                                      "feature_screen_reader_desc":  "Estructurado con elementos HTML5 semánticos, textos alternativos descriptivos para gráficos del juego y etiquetas ARIA.",
                                      "conformance_title":  "// Estado de Conformidad",
-                                     "conformance_text":  "Las Pautas de Accesibilidad para el Contenido Web (WCAG) definen los requisitos para diseñadores y desarrolladores a fin de mejorar la accesibilidad para personas con discapacidad. Axiom Force cumple parcialmente con los estándares WCAG 2.1 Nivel AA.",
+                                     "conformance_text":  "Las Pautas de Accesibilidad para el Contenido Web (WCAG) definen los requisitos para diseñadores y desarrolladores a fin de mejorar la accesibilidad para personas con discapacidad. Wardline 2157 cumple parcialmente con los estándares WCAG 2.1 Nivel AA.",
                                      "feedback_title":  "// Comentarios y Asistencia",
-                                     "feedback_text":  "Agradecemos sus comentarios sobre la accesibilidad de Axiom Force. Si encuentra barreras de accesibilidad o necesita asistencia, póngase en contacto con nuestro equipo de soporte:",
+                                     "feedback_text":  "Agradecemos sus comentarios sobre la accesibilidad de Wardline 2157. Si encuentra barreras de accesibilidad o necesita asistencia, póngase en contacto con nuestro equipo de soporte:",
                                      "close":  "Cerrar Declaración"
                                  },
                "auth":  {
@@ -625,7 +625,7 @@
                                 "skip":  "Saltar al contenido",
                                 "close":  "Cerrar",
                                 "releaseQ":  "¿Cuándo estará disponible el juego?",
-                                "releaseA":  "Axiom Force está en desarrollo. No se ha anunciado una fecha de lanzamiento.",
+                                "releaseA":  "Wardline 2157 está en desarrollo. No se ha anunciado una fecha de lanzamiento.",
                                 "platformsQ":  "¿En qué plataformas se lanzará el juego?",
                                 "platformsA":  "Las plataformas de lanzamiento aún no se han confirmado.",
                                 "accountQ":  "¿Para qué sirve una cuenta?",
@@ -747,7 +747,7 @@
                            "logout":  "DÉCONNEXION"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Un jeu d\u0027action et de plateformes en 2D dans le Los Angeles de 2157."
                         },
                "modal":  {
@@ -876,7 +876,7 @@
                "accessibility":  {
                                      "title":  "Déclaration d\u0027accessibilité",
                                      "commitment_title":  "// Notre Engagement",
-                                     "commitment_text":  "Axiom Force s\u0027engage à garantir l\u0027accessibilité numérique aux personnes en situation de handicap. Nous améliorons continuellement l\u0027expérience utilisateur pour tous et appliquons les normes d\u0027accessibilité pertinentes (WCAG 2.1 Niveau AA).",
+                                     "commitment_text":  "Wardline 2157 s\u0027engage à garantir l\u0027accessibilité numérique aux personnes en situation de handicap. Nous améliorons continuellement l\u0027expérience utilisateur pour tous et appliquons les normes d\u0027accessibilité pertinentes (WCAG 2.1 Niveau AA).",
                                      "features_title":  "// Fonctionnalités d\u0027accessibilité",
                                      "feature_keyboard_title":  "Navigation au clavier :",
                                      "feature_keyboard_desc":  "Accessibilité complète au clavier sur l\u0027ensemble du site web et de l\u0027interface de jeu avec indicateurs de focus clairs et raccourcis configurables.",
@@ -887,9 +887,9 @@
                                      "feature_screen_reader_title":  "Compatible lecteurs d\u0027écran :",
                                      "feature_screen_reader_desc":  "Structuré avec des éléments HTML5 sémantiques, des textes alternatifs descriptifs pour les visuels du jeu et des attributs ARIA.",
                                      "conformance_title":  "// Statut de conformité",
-                                     "conformance_text":  "Les Règles pour l\u0027accessibilité des contenus Web (WCAG) définissent les exigences pour les concepteurs et développeurs afin d\u0027améliorer l\u0027accessibilité pour les personnes en situation de handicap. Axiom Force est partiellement conforme aux normes WCAG 2.1 Niveau AA.",
+                                     "conformance_text":  "Les Règles pour l\u0027accessibilité des contenus Web (WCAG) définissent les exigences pour les concepteurs et développeurs afin d\u0027améliorer l\u0027accessibilité pour les personnes en situation de handicap. Wardline 2157 est partiellement conforme aux normes WCAG 2.1 Niveau AA.",
                                      "feedback_title":  "// Retours \u0026 Assistance",
-                                     "feedback_text":  "Nous apprécions vos retours sur l\u0027accessibilité d\u0027Axiom Force. Si vous rencontrez des obstacles d\u0027accessibilité ou avez besoin d\u0027aide, veuillez contacter notre équipe d\u0027assistance :",
+                                     "feedback_text":  "Nous apprécions vos retours sur l\u0027accessibilité d\u0027Wardline 2157. Si vous rencontrez des obstacles d\u0027accessibilité ou avez besoin d\u0027aide, veuillez contacter notre équipe d\u0027assistance :",
                                      "close":  "Fermer la déclaration"
                                  },
                "auth":  {
@@ -988,7 +988,7 @@
                                 "skip":  "Aller au contenu",
                                 "close":  "Fermer",
                                 "releaseQ":  "Quand le jeu sera-t-il disponible ?",
-                                "releaseA":  "Axiom Force est en développement. Aucune date de sortie n\u0027a été annoncée.",
+                                "releaseA":  "Wardline 2157 est en développement. Aucune date de sortie n\u0027a été annoncée.",
                                 "platformsQ":  "Sur quelles plateformes le jeu sortira-t-il ?",
                                 "platformsA":  "Les plateformes de sortie ne sont pas encore confirmées.",
                                 "accountQ":  "À quoi sert un compte ?",
@@ -1110,7 +1110,7 @@
                            "logout":  "SAIR"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Um jogo de ação e plataformas em 2D passado em Los Angeles no ano de 2157."
                         },
                "modal":  {
@@ -1239,7 +1239,7 @@
                "accessibility":  {
                                      "title":  "Declaração de Acessibilidade",
                                      "commitment_title":  "// Nosso Compromisso",
-                                     "commitment_text":  "Axiom Force está comprometido em garantir a acessibilidade digital para pessoas com deficiência. Estamos melhorando continuamente a experiência do usuário para todos e aplicando os padrões relevantes de acessibilidade (WCAG 2.1 Nível AA).",
+                                     "commitment_text":  "Wardline 2157 está comprometido em garantir a acessibilidade digital para pessoas com deficiência. Estamos melhorando continuamente a experiência do usuário para todos e aplicando os padrões relevantes de acessibilidade (WCAG 2.1 Nível AA).",
                                      "features_title":  "// Recursos de Acessibilidade",
                                      "feature_keyboard_title":  "Navegação por Teclado:",
                                      "feature_keyboard_desc":  "Acessibilidade total por teclado em todo o site e interface do jogo com indicadores claros de foco e atalhos personalizáveis.",
@@ -1250,9 +1250,9 @@
                                      "feature_screen_reader_title":  "Compatível com Leitores de Tela:",
                                      "feature_screen_reader_desc":  "Estruturado com elementos HTML5 semânticos, texto alternativo descritivo para elementos visuais do jogo e atributos ARIA.",
                                      "conformance_title":  "// Status de Conformidade",
-                                     "conformance_text":  "As Diretrizes de Acessibilidade para Conteúdo Web (WCAG) definem requisitos para designers e desenvolvedores melhorarem a acessibilidade para pessoas com deficiência. O Axiom Force está parcialmente em conformidade com os padrões WCAG 2.1 Nível AA.",
+                                     "conformance_text":  "As Diretrizes de Acessibilidade para Conteúdo Web (WCAG) definem requisitos para designers e desenvolvedores melhorarem a acessibilidade para pessoas com deficiência. O Wardline 2157 está parcialmente em conformidade com os padrões WCAG 2.1 Nível AA.",
                                      "feedback_title":  "// Feedback e Suporte",
-                                     "feedback_text":  "Agradecemos seus comentários sobre a acessibilidade do Axiom Force. Se você encontrar barreiras de acessibilidade ou precisar de ajuda, entre em contato com nossa equipe de suporte:",
+                                     "feedback_text":  "Agradecemos seus comentários sobre a acessibilidade do Wardline 2157. Se você encontrar barreiras de acessibilidade ou precisar de ajuda, entre em contato com nossa equipe de suporte:",
                                      "close":  "Fechar Declaração"
                                  },
                "auth":  {
@@ -1351,7 +1351,7 @@
                                 "skip":  "Saltar para o conteúdo",
                                 "close":  "Fechar",
                                 "releaseQ":  "Quando estará disponível o jogo?",
-                                "releaseA":  "Axiom Force está em desenvolvimento. Ainda não foi anunciada uma data de lançamento.",
+                                "releaseA":  "Wardline 2157 está em desenvolvimento. Ainda não foi anunciada uma data de lançamento.",
                                 "platformsQ":  "Em que plataformas será lançado o jogo?",
                                 "platformsA":  "As plataformas de lançamento ainda não foram confirmadas.",
                                 "accountQ":  "Para que serve uma conta?",
@@ -1473,7 +1473,7 @@
                            "logout":  "ABMELDEN"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Ein 2D-Action-Plattformer im Los Angeles des Jahres 2157."
                         },
                "modal":  {
@@ -1602,7 +1602,7 @@
                "accessibility":  {
                                      "title":  "Erklärung zur Barrierefreiheit",
                                      "commitment_title":  "// Unsere Verpflichtung",
-                                     "commitment_text":  "Axiom Force setzt sich dafür ein, die digitale Barrierefreiheit für Menschen mit Behinderungen zu gewährleisten. Wir verbessern kontinuierlich die Benutzererfahrung für alle und wenden relevante Barrierefreiheitsstandards an (WCAG 2.1 Stufe AA).",
+                                     "commitment_text":  "Wardline 2157 setzt sich dafür ein, die digitale Barrierefreiheit für Menschen mit Behinderungen zu gewährleisten. Wir verbessern kontinuierlich die Benutzererfahrung für alle und wenden relevante Barrierefreiheitsstandards an (WCAG 2.1 Stufe AA).",
                                      "features_title":  "// Funktionen für Barrierefreiheit",
                                      "feature_keyboard_title":  "Tastaturnavigation:",
                                      "feature_keyboard_desc":  "Vollständige Tastaturbedienung auf der gesamten Website und im Spiel mit deutlichen Fokus-Indikatoren und anpassbaren Tastenkürzeln.",
@@ -1613,9 +1613,9 @@
                                      "feature_screen_reader_title":  "Screenreader-Bereit:",
                                      "feature_screen_reader_desc":  "Strukturiert mit semantischen HTML5-Elementen, beschreibenden Alt-Texten für Spielgrafiken und ARIA-Labels.",
                                      "conformance_title":  "// Konformitätsstatus",
-                                     "conformance_text":  "Die Web Content Accessibility Guidelines (WCAG) definieren Anforderungen für Designer und Entwickler, um die Barrierefreiheit für Menschen mit Behinderungen zu verbessern. Axiom Force ist teilweise konform mit den Standards der WCAG 2.1 Stufe AA.",
+                                     "conformance_text":  "Die Web Content Accessibility Guidelines (WCAG) definieren Anforderungen für Designer und Entwickler, um die Barrierefreiheit für Menschen mit Behinderungen zu verbessern. Wardline 2157 ist teilweise konform mit den Standards der WCAG 2.1 Stufe AA.",
                                      "feedback_title":  "// Feedback \u0026 Unterstützung",
-                                     "feedback_text":  "Wir freuen uns über Ihr Feedback zur Barrierefreiheit von Axiom Force. Sollten Sie auf Barrieren stoßen oder Hilfe benötigen, kontaktieren Sie bitte unser Support-Team:",
+                                     "feedback_text":  "Wir freuen uns über Ihr Feedback zur Barrierefreiheit von Wardline 2157. Sollten Sie auf Barrieren stoßen oder Hilfe benötigen, kontaktieren Sie bitte unser Support-Team:",
                                      "close":  "Erklärung schließen"
                                  },
                "auth":  {
@@ -1714,7 +1714,7 @@
                                 "skip":  "Zum Inhalt springen",
                                 "close":  "Schließen",
                                 "releaseQ":  "Wann wird das Spiel verfügbar sein?",
-                                "releaseA":  "Axiom Force befindet sich in Entwicklung. Ein Veröffentlichungstermin wurde noch nicht bekannt gegeben.",
+                                "releaseA":  "Wardline 2157 befindet sich in Entwicklung. Ein Veröffentlichungstermin wurde noch nicht bekannt gegeben.",
                                 "platformsQ":  "Auf welchen Plattformen wird das Spiel erscheinen?",
                                 "platformsA":  "Die Veröffentlichungsplattformen stehen noch nicht fest.",
                                 "accountQ":  "Wozu dient ein Konto?",
@@ -1836,7 +1836,7 @@
                            "logout":  "DISCONNETTI"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Un gioco d\u0027azione e piattaforme in 2D ambientato a Los Angeles nel 2157."
                         },
                "modal":  {
@@ -1965,7 +1965,7 @@
                "accessibility":  {
                                      "title":  "Dichiarazione di accessibilità",
                                      "commitment_title":  "// Il Nostro Impegno",
-                                     "commitment_text":  "Axiom Force si impegna a garantire l\u0027accessibilità digitale alle persone con disabilità. Miglioriamo costantemente l\u0027esperienza utente per tutti e applichiamo i pertinenti standard di accessibilità (WCAG 2.1 Livello AA).",
+                                     "commitment_text":  "Wardline 2157 si impegna a garantire l\u0027accessibilità digitale alle persone con disabilità. Miglioriamo costantemente l\u0027esperienza utente per tutti e applichiamo i pertinenti standard di accessibilità (WCAG 2.1 Livello AA).",
                                      "features_title":  "// Funzionalità di accessibilità",
                                      "feature_keyboard_title":  "Navigazione da tastiera:",
                                      "feature_keyboard_desc":  "Piena accessibilità da tastiera su tutto il sito web e nell\u0027interfaccia di gioco con chiari indicatori di focus e tasti personalizzabili.",
@@ -1976,9 +1976,9 @@
                                      "feature_screen_reader_title":  "Supporto screen reader:",
                                      "feature_screen_reader_desc":  "Strutturato con elementi semantici HTML5, testo alternativo descrittivo per la grafica di gioco ed etichette ARIA.",
                                      "conformance_title":  "// Stato di conformità",
-                                     "conformance_text":  "Le Linee guida per l\u0027accessibilità dei contenuti Web (WCAG) definiscono i requisiti per designer e sviluppatori volti a migliorare l\u0027accessibilità per le persone con disabilità. Axiom Force è parzialmente conforme agli standard WCAG 2.1 Livello AA.",
+                                     "conformance_text":  "Le Linee guida per l\u0027accessibilità dei contenuti Web (WCAG) definiscono i requisiti per designer e sviluppatori volti a migliorare l\u0027accessibilità per le persone con disabilità. Wardline 2157 è parzialmente conforme agli standard WCAG 2.1 Livello AA.",
                                      "feedback_title":  "// Feedback e Supporto",
-                                     "feedback_text":  "Accogliamo con favore i vostri commenti sull\u0027accessibilità di Axiom Force. Se riscontrate barriere di accessibilità o avete bisogno di assistenza, contattate il nostro team di supporto:",
+                                     "feedback_text":  "Accogliamo con favore i vostri commenti sull\u0027accessibilità di Wardline 2157. Se riscontrate barriere di accessibilità o avete bisogno di assistenza, contattate il nostro team di supporto:",
                                      "close":  "Chiudi dichiarazione"
                                  },
                "auth":  {
@@ -2077,7 +2077,7 @@
                                 "skip":  "Vai al contenuto",
                                 "close":  "Chiudi",
                                 "releaseQ":  "Quando sarà disponibile il gioco?",
-                                "releaseA":  "Axiom Force è in sviluppo. Non è stata annunciata una data di uscita.",
+                                "releaseA":  "Wardline 2157 è in sviluppo. Non è stata annunciata una data di uscita.",
                                 "platformsQ":  "Su quali piattaforme uscirà il gioco?",
                                 "platformsA":  "Le piattaforme di uscita non sono ancora confermate.",
                                 "accountQ":  "A cosa serve un account?",
@@ -2199,7 +2199,7 @@
                            "logout":  "WYLOGUJ SIĘ"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Platformowa gra akcji 2D osadzona w Los Angeles w 2157 roku."
                         },
                "modal":  {
@@ -2328,7 +2328,7 @@
                "accessibility":  {
                                      "title":  "Deklaracja dostępności",
                                      "commitment_title":  "// Nasze Zobowiązanie",
-                                     "commitment_text":  "Axiom Force dokłada wszelkich starań, aby zapewnić dostępność cyfrową osobom z niepełnosprawnościami. Nieustannie ulepszamy doświadczenia użytkowników dla wszystkich i stosujemy odpowiednie standardy dostępności (WCAG 2.1 Poziom AA).",
+                                     "commitment_text":  "Wardline 2157 dokłada wszelkich starań, aby zapewnić dostępność cyfrową osobom z niepełnosprawnościami. Nieustannie ulepszamy doświadczenia użytkowników dla wszystkich i stosujemy odpowiednie standardy dostępności (WCAG 2.1 Poziom AA).",
                                      "features_title":  "// Funkcje dostępności",
                                      "feature_keyboard_title":  "Nawigacja klawiaturą:",
                                      "feature_keyboard_desc":  "Pełna dostępność za pomocą klawiatury na stronie i w interfejsie gry z wyraźnymi wskaźnikami fokusu i konfigurowalnymi klawiszami.",
@@ -2339,9 +2339,9 @@
                                      "feature_screen_reader_title":  "Obsługa czytników ekranu:",
                                      "feature_screen_reader_desc":  "Zbudowane z semantycznych elementów HTML5, opisowych tekstów alternatywnych dla grafik gry oraz etykiet ARIA.",
                                      "conformance_title":  "// Status zgodności",
-                                     "conformance_text":  "Wytyczne dotyczące dostępności treści internetowych (WCAG) definiują wymagania dla projektantów i programistów w celu poprawy dostępności dla osób z niepełnosprawnościami. Axiom Force jest częściowo zgodny ze standardami WCAG 2.1 na poziomie AA.",
+                                     "conformance_text":  "Wytyczne dotyczące dostępności treści internetowych (WCAG) definiują wymagania dla projektantów i programistów w celu poprawy dostępności dla osób z niepełnosprawnościami. Wardline 2157 jest częściowo zgodny ze standardami WCAG 2.1 na poziomie AA.",
                                      "feedback_title":  "// Opinie i wsparcie",
-                                     "feedback_text":  "Czekamy na Twoje opinie na temat dostępności Axiom Force. Jeśli napotkasz jakiekolwiek bariery lub potrzebujesz pomocy, skontaktuj się z naszym zespołem wsparcia:",
+                                     "feedback_text":  "Czekamy na Twoje opinie na temat dostępności Wardline 2157. Jeśli napotkasz jakiekolwiek bariery lub potrzebujesz pomocy, skontaktuj się z naszym zespołem wsparcia:",
                                      "close":  "Zamknij deklarację"
                                  },
                "auth":  {
@@ -2440,7 +2440,7 @@
                                 "skip":  "Przejdź do treści",
                                 "close":  "Zamknij",
                                 "releaseQ":  "Kiedy gra będzie dostępna?",
-                                "releaseA":  "Axiom Force jest w trakcie tworzenia. Data premiery nie została ogłoszona.",
+                                "releaseA":  "Wardline 2157 jest w trakcie tworzenia. Data premiery nie została ogłoszona.",
                                 "platformsQ":  "Na jakich platformach ukaże się gra?",
                                 "platformsA":  "Platformy wydania nie zostały jeszcze potwierdzone.",
                                 "accountQ":  "Do czego służy konto?",
@@ -2562,7 +2562,7 @@
                            "logout":  "ÇIKIŞ YAP"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "2157 yılında Los Angeles\u0027ta geçen bir 2D aksiyon platform oyunu."
                         },
                "modal":  {
@@ -2691,7 +2691,7 @@
                "accessibility":  {
                                      "title":  "Erişilebilirlik Bildirimi",
                                      "commitment_title":  "// Taahhüdümüz",
-                                     "commitment_text":  "Axiom Force, engelli bireyler için dijital erişilebilirliği sağlamaya kararlıdır. Herkes için kullanıcı deneyimini sürekli iyileştiriyor ve ilgili erişilebilirlik standartlarını (WCAG 2.1 Düzey AA) uyguluyoruz.",
+                                     "commitment_text":  "Wardline 2157, engelli bireyler için dijital erişilebilirliği sağlamaya kararlıdır. Herkes için kullanıcı deneyimini sürekli iyileştiriyor ve ilgili erişilebilirlik standartlarını (WCAG 2.1 Düzey AA) uyguluyoruz.",
                                      "features_title":  "// Erişilebilirlik Özellikleri",
                                      "feature_keyboard_title":  "Klavye Gezintisi:",
                                      "feature_keyboard_desc":  "Net odak göstergeleri ve özelleştirilebilir tuş atamalarıyla web sitesinde ve oyun içi kullanıcı arayüzünde tam klavye erişilebilirliği.",
@@ -2702,9 +2702,9 @@
                                      "feature_screen_reader_title":  "Ekran Okuyucu Uyumlu:",
                                      "feature_screen_reader_desc":  "Semantik HTML5 öğeleri, oyun grafikleri için açıklayıcı alt metinler ve ARIA etiketleri ile yapılandırılmıştır.",
                                      "conformance_title":  "// Uygunluk Durumu",
-                                     "conformance_text":  "Web İçeriği Erişilebilirlik Yönergeleri (WCAG), engelli bireyler için erişilebilirliği artırmak üzere tasarımcılar ve geliştiriciler için gereksinimleri tanımlar. Axiom Force, WCAG 2.1 Düzey AA standartlarına kısmen uygundur.",
+                                     "conformance_text":  "Web İçeriği Erişilebilirlik Yönergeleri (WCAG), engelli bireyler için erişilebilirliği artırmak üzere tasarımcılar ve geliştiriciler için gereksinimleri tanımlar. Wardline 2157, WCAG 2.1 Düzey AA standartlarına kısmen uygundur.",
                                      "feedback_title":  "// Geri Bildirim ve Destek",
-                                     "feedback_text":  "Axiom Force\u0027un erişilebilirliği hakkındaki geri bildirimlerinizi memnuniyetle karşılıyoruz. Erişilebilirlik engelleriyle karşılaşırsanız veya yardıma ihtiyacınız olursa lütfen destek ekibimizle iletişime geçin:",
+                                     "feedback_text":  "Wardline 2157\u0027un erişilebilirliği hakkındaki geri bildirimlerinizi memnuniyetle karşılıyoruz. Erişilebilirlik engelleriyle karşılaşırsanız veya yardıma ihtiyacınız olursa lütfen destek ekibimizle iletişime geçin:",
                                      "close":  "Bildirimi Kapat"
                                  },
                "auth":  {
@@ -2803,7 +2803,7 @@
                                 "skip":  "İçeriğe geç",
                                 "close":  "Kapat",
                                 "releaseQ":  "Oyun ne zaman çıkacak?",
-                                "releaseA":  "Axiom Force geliştirme aşamasındadır. Çıkış tarihi henüz duyurulmadı.",
+                                "releaseA":  "Wardline 2157 geliştirme aşamasındadır. Çıkış tarihi henüz duyurulmadı.",
                                 "platformsQ":  "Oyun hangi platformlarda çıkacak?",
                                 "platformsA":  "Çıkış platformları henüz doğrulanmadı.",
                                 "accountQ":  "Hesap ne işe yarar?",
@@ -2925,7 +2925,7 @@
                            "logout":  "ログアウト"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "2157年のロサンゼルスを舞台にした2Dアクションプラットフォームゲーム。"
                         },
                "modal":  {
@@ -3054,7 +3054,7 @@
                "accessibility":  {
                                      "title":  "アクセシビリティ方針",
                                      "commitment_title":  "// 私たちの取り組み",
-                                     "commitment_text":  "Axiom Force は障害を持つ方々へのデジタルアクセシビリティの確保に尽力しています。私たちはすべての人にとってのユーザー体験を継続的に向上させ、関連するアクセシビリティ基準（WCAG 2.1 レベル AA）を適用しています。",
+                                     "commitment_text":  "Wardline 2157 は障害を持つ方々へのデジタルアクセシビリティの確保に尽力しています。私たちはすべての人にとってのユーザー体験を継続的に向上させ、関連するアクセシビリティ基準（WCAG 2.1 レベル AA）を適用しています。",
                                      "features_title":  "// アクセシビリティ機能",
                                      "feature_keyboard_title":  "キーボード操作:",
                                      "feature_keyboard_desc":  "明確なフォーカス表示とカスタマイズ可能なキー割り当てにより、ウェブサイトおよびゲーム内UIの全キーボード操作に対応。",
@@ -3065,9 +3065,9 @@
                                      "feature_screen_reader_title":  "スクリーンリーダー対応:",
                                      "feature_screen_reader_desc":  "セマンティックなHTML5要素、ゲーム画像の詳細な代替テキスト、ARIAラベルを用いて構築されています。",
                                      "conformance_title":  "// 適合状況",
-                                     "conformance_text":  "ウェブコンテンツ・アクセシビリティ・ガイドライン（WCAG）は、障害を持つ方々のアクセシビリティを向上させるために設計者や開発者に対する要件を定めています。Axiom Force は WCAG 2.1 レベル AA 規格に一部準拠しています。",
+                                     "conformance_text":  "ウェブコンテンツ・アクセシビリティ・ガイドライン（WCAG）は、障害を持つ方々のアクセシビリティを向上させるために設計者や開発者に対する要件を定めています。Wardline 2157 は WCAG 2.1 レベル AA 規格に一部準拠しています。",
                                      "feedback_title":  "// ご意見・サポート",
-                                     "feedback_text":  "Axiom Force のアクセシビリティに関するご意見をお待ちしております。アクセシビリティの障壁に遭遇した場合やサポートが必要な場合は、サポートチームまでご連絡ください:",
+                                     "feedback_text":  "Wardline 2157 のアクセシビリティに関するご意見をお待ちしております。アクセシビリティの障壁に遭遇した場合やサポートが必要な場合は、サポートチームまでご連絡ください:",
                                      "close":  "閉じる"
                                  },
                "auth":  {
@@ -3166,7 +3166,7 @@
                                 "skip":  "本文へ移動",
                                 "close":  "閉じる",
                                 "releaseQ":  "ゲームはいつ発売されますか？",
-                                "releaseA":  "Axiom Forceは開発中です。発売日は未発表です。",
+                                "releaseA":  "Wardline 2157は開発中です。発売日は未発表です。",
                                 "platformsQ":  "どのプラットフォームで発売されますか？",
                                 "platformsA":  "発売プラットフォームは未定です。",
                                 "accountQ":  "アカウントは何に使いますか？",
@@ -3288,7 +3288,7 @@
                            "logout":  "로그아웃"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "2157년 로스앤젤레스를 배경으로 한 2D 액션 플랫폼 게임."
                         },
                "modal":  {
@@ -3417,7 +3417,7 @@
                "accessibility":  {
                                      "title":  "웹 접근성 선언문",
                                      "commitment_title":  "// 우리의 약속",
-                                     "commitment_text":  "Axiom Force는 장애인을 위한 디지털 접근성을 보장하기 위해 최선을 다하고 있습니다. 우리는 모든 사용자를 위한 경험을 지속적으로 개선하고 관련 접근성 표준(WCAG 2.1 레벨 AA)을 적용하고 있습니다.",
+                                     "commitment_text":  "Wardline 2157는 장애인을 위한 디지털 접근성을 보장하기 위해 최선을 다하고 있습니다. 우리는 모든 사용자를 위한 경험을 지속적으로 개선하고 관련 접근성 표준(WCAG 2.1 레벨 AA)을 적용하고 있습니다.",
                                      "features_title":  "// 접근성 기능",
                                      "feature_keyboard_title":  "키보드 내비게이션:",
                                      "feature_keyboard_desc":  "명확한 포커스 표시기와 사용자 정의 키 설정을 통해 웹사이트 및 게임 내 UI 전반에서 완벽한 키보드 접근성을 지원합니다.",
@@ -3428,9 +3428,9 @@
                                      "feature_screen_reader_title":  "스크린 리더 지원:",
                                      "feature_screen_reader_desc":  "시맨틱 HTML5 요소, 게임 그래픽을 위한 설명형 대체 텍스트 및 ARIA 라벨로 구성되어 있습니다.",
                                      "conformance_title":  "// 적합성 현황",
-                                     "conformance_text":  "웹 콘텐츠 접근성 지침(WCAG)은 디자이너와 개발자가 장애인을 위한 접근성을 개선하기 위한 요구 사항을 정의합니다. Axiom Force는 WCAG 2.1 레벨 AA 표준을 부분적으로 준수합니다.",
+                                     "conformance_text":  "웹 콘텐츠 접근성 지침(WCAG)은 디자이너와 개발자가 장애인을 위한 접근성을 개선하기 위한 요구 사항을 정의합니다. Wardline 2157는 WCAG 2.1 레벨 AA 표준을 부분적으로 준수합니다.",
                                      "feedback_title":  "// 피드백 및 지원",
-                                     "feedback_text":  "Axiom Force의 접근성에 대한 여러분의 피드백을 환영합니다. 접근성 장벽에 부딪히거나 도움이 필요한 경우 지원 팀에 문의해 주십시오:",
+                                     "feedback_text":  "Wardline 2157의 접근성에 대한 여러분의 피드백을 환영합니다. 접근성 장벽에 부딪히거나 도움이 필요한 경우 지원 팀에 문의해 주십시오:",
                                      "close":  "닫기"
                                  },
                "auth":  {
@@ -3529,7 +3529,7 @@
                                 "skip":  "본문으로 건너뛰기",
                                 "close":  "닫기",
                                 "releaseQ":  "게임은 언제 출시되나요?",
-                                "releaseA":  "Axiom Force는 개발 중입니다. 출시일은 아직 발표되지 않았습니다.",
+                                "releaseA":  "Wardline 2157는 개발 중입니다. 출시일은 아직 발표되지 않았습니다.",
                                 "platformsQ":  "어떤 플랫폼으로 출시되나요?",
                                 "platformsA":  "출시 플랫폼은 아직 확정되지 않았습니다.",
                                 "accountQ":  "계정은 어디에 사용하나요?",
@@ -3651,7 +3651,7 @@
                            "logout":  "退出登录"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "一款以2157年的洛杉矶为背景的2D动作平台游戏。"
                         },
                "modal":  {
@@ -3780,7 +3780,7 @@
                "accessibility":  {
                                      "title":  "无障碍声明",
                                      "commitment_title":  "// 我们的承诺",
-                                     "commitment_text":  "Axiom Force 致力于确保残障人士的无障碍数字体验。我们不断改进面向所有人的用户体验，并应用相关的无障碍标准（WCAG 2.1 AA 级）。",
+                                     "commitment_text":  "Wardline 2157 致力于确保残障人士的无障碍数字体验。我们不断改进面向所有人的用户体验，并应用相关的无障碍标准（WCAG 2.1 AA 级）。",
                                      "features_title":  "// 无障碍功能",
                                      "feature_keyboard_title":  "键盘导航：",
                                      "feature_keyboard_desc":  "整个网站和游戏UI均支持完整的键盘无障碍操作，具备清晰的焦点指示器和自定义快捷键。",
@@ -3791,9 +3791,9 @@
                                      "feature_screen_reader_title":  "屏幕阅读器支持：",
                                      "feature_screen_reader_desc":  "采用语义化 HTML5 元素、游戏图形的描述性替代文本（alt）以及 ARIA 标签构建。",
                                      "conformance_title":  "// 符合性状态",
-                                     "conformance_text":  "网页内容无障碍指南 (WCAG) 规定了设计人员和开发人员改善残障人士无障碍体验的要求。Axiom Force 部分符合 WCAG 2.1 AA 级标准。",
+                                     "conformance_text":  "网页内容无障碍指南 (WCAG) 规定了设计人员和开发人员改善残障人士无障碍体验的要求。Wardline 2157 部分符合 WCAG 2.1 AA 级标准。",
                                      "feedback_title":  "// 反馈与支持",
-                                     "feedback_text":  "我们欢迎您对 Axiom Force 的无障碍功能提出宝贵意见。如果您遇到无障碍障碍或需要帮助，请联系我们的支持团队：",
+                                     "feedback_text":  "我们欢迎您对 Wardline 2157 的无障碍功能提出宝贵意见。如果您遇到无障碍障碍或需要帮助，请联系我们的支持团队：",
                                      "close":  "关闭声明"
                                  },
                "auth":  {
@@ -3892,7 +3892,7 @@
                                 "skip":  "跳至正文",
                                 "close":  "关闭",
                                 "releaseQ":  "游戏何时推出？",
-                                "releaseA":  "Axiom Force正在开发中，尚未公布发售日期。",
+                                "releaseA":  "Wardline 2157正在开发中，尚未公布发售日期。",
                                 "platformsQ":  "游戏将在哪些平台推出？",
                                 "platformsA":  "发行平台尚未确定。",
                                 "accountQ":  "账号有什么用途？",
@@ -4014,7 +4014,7 @@
                            "logout":  "התנתקות"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "משחק פעולה ופלטפורמה דו־ממדי המתרחש בלוס אנג\u0027לס בשנת 2157."
                         },
                "modal":  {
@@ -4143,7 +4143,7 @@
                "accessibility":  {
                                      "title":  "הצהרת נגישות",
                                      "commitment_title":  "// המחויבות שלנו",
-                                     "commitment_text":  "Axiom Force מחויבת להבטחת נגישות דיגיטלית לאנשים עם מוגבלויות. אנו משפרים ללא הרף את חוויית המשתמש עבור כולם ומיישמים תקני נגישות רלוונטיים (WCAG 2.1 ברמה AA).",
+                                     "commitment_text":  "Wardline 2157 מחויבת להבטחת נגישות דיגיטלית לאנשים עם מוגבלויות. אנו משפרים ללא הרף את חוויית המשתמש עבור כולם ומיישמים תקני נגישות רלוונטיים (WCAG 2.1 ברמה AA).",
                                      "features_title":  "// תכונות נגישות",
                                      "feature_keyboard_title":  "ניווט במקלדת:",
                                      "feature_keyboard_desc":  "נגישות מלאה במקלדת בכל האתר ובממשק המשחק עם מחווני פוקוס ברורים והתאמת מקשים אישית.",
@@ -4154,9 +4154,9 @@
                                      "feature_screen_reader_title":  "תמיכה בקוראי מסך:",
                                      "feature_screen_reader_desc":  "בנוי עם רכיבי HTML5 סמנטיים, טקסט חלופי תיאורי לגרפיקת המשחק ותגיות ARIA.",
                                      "conformance_title":  "// סטטוס תאימות",
-                                     "conformance_text":  "הקווים המנחים לנגישות תכני אינטרנט (WCAG) מגדירים דרישות למעצבים ומפתחים לשיפור הנגישות עבור אנשים עם מוגבלויות. Axiom Force תואם באופן חלקי לתקני WCAG 2.1 ברמה AA.",
+                                     "conformance_text":  "הקווים המנחים לנגישות תכני אינטרנט (WCAG) מגדירים דרישות למעצבים ומפתחים לשיפור הנגישות עבור אנשים עם מוגבלויות. Wardline 2157 תואם באופן חלקי לתקני WCAG 2.1 ברמה AA.",
                                      "feedback_title":  "// משוב ותמיכה",
-                                     "feedback_text":  "אנו מקדמים בברכה את המשוב שלך על הנגישות של Axiom Force. אם נתקלת במחסומי נגישות או שאתה זקוק לעזרה, אנא צור קשר עם צוות התמיכה שלנו:",
+                                     "feedback_text":  "אנו מקדמים בברכה את המשוב שלך על הנגישות של Wardline 2157. אם נתקלת במחסומי נגישות או שאתה זקוק לעזרה, אנא צור קשר עם צוות התמיכה שלנו:",
                                      "close":  "סגור הצהרה"
                                  },
                "auth":  {
@@ -4255,7 +4255,7 @@
                                 "skip":  "דילוג לתוכן",
                                 "close":  "סגירה",
                                 "releaseQ":  "מתי המשחק יהיה זמין?",
-                                "releaseA":  "Axiom Force נמצא בפיתוח. טרם הוכרז תאריך יציאה.",
+                                "releaseA":  "Wardline 2157 נמצא בפיתוח. טרם הוכרז תאריך יציאה.",
                                 "platformsQ":  "באילו פלטפורמות המשחק ייצא?",
                                 "platformsA":  "פלטפורמות ההשקה טרם אושרו.",
                                 "accountQ":  "למה משמש החשבון?",
@@ -4377,7 +4377,7 @@
                            "logout":  "تسجيل الخروج"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "لعبة أكشن ومنصات ثنائية الأبعاد تدور أحداثها في لوس أنجلوس عام 2157."
                         },
                "modal":  {
@@ -4507,7 +4507,7 @@
                "accessibility":  {
                                      "title":  "بيان إمكانية الوصول",
                                      "commitment_title":  "// التزامنا",
-                                     "commitment_text":  "تلتزم Axiom Force بضمان إمكانية الوصول الرقمي للأشخاص ذوي الإعاقة. نحن نعمل باستمرار على تحسين تجربة المستخدم للجميع وتطبيق معايير إمكانية الوصول ذات الصلة (WCAG 2.1 المستوى AA).",
+                                     "commitment_text":  "تلتزم Wardline 2157 بضمان إمكانية الوصول الرقمي للأشخاص ذوي الإعاقة. نحن نعمل باستمرار على تحسين تجربة المستخدم للجميع وتطبيق معايير إمكانية الوصول ذات الصلة (WCAG 2.1 المستوى AA).",
                                      "features_title":  "// ميزات إمكانية الوصول",
                                      "feature_keyboard_title":  "التنقل عبر لوحة المفاتيح:",
                                      "feature_keyboard_desc":  "إمكانية الوصول الكامل عبر لوحة المفاتيح في الموقع وواجهة اللعبة مع مؤشرات تركيز واضحة واختصارات مخصصة.",
@@ -4518,9 +4518,9 @@
                                      "feature_screen_reader_title":  "جاهز لقارئات الشاشة:",
                                      "feature_screen_reader_desc":  "منظم بعناصر HTML5 دلالية، ونصوص بديلة وصفية لرسومات اللعبة، وتسميات ARIA توضيحية.",
                                      "conformance_title":  "// حالة الامتثال",
-                                     "conformance_text":  "تحدد إرشادات إمكانية الوصول إلى محتوى الويب (WCAG) متطلبات المصممين والمطورين لتحسين إمكانية الوصول للأشخاص ذوي الإعاقة. تتوافق لعبة Axiom Force جزئياً مع معايير WCAG 2.1 المستوى AA.",
+                                     "conformance_text":  "تحدد إرشادات إمكانية الوصول إلى محتوى الويب (WCAG) متطلبات المصممين والمطورين لتحسين إمكانية الوصول للأشخاص ذوي الإعاقة. تتوافق لعبة Wardline 2157 جزئياً مع معايير WCAG 2.1 المستوى AA.",
                                      "feedback_title":  "// الملاحظات والدعم",
-                                     "feedback_text":  "نرحب بملاحظاتكم حول إمكانية الوصول في Axiom Force. إذا واجهتم أي عوائق في إمكانية الوصول أو كنتم بحاجة إلى مساعدة، يُرجى التواصل مع فريق الدعم لدينا:",
+                                     "feedback_text":  "نرحب بملاحظاتكم حول إمكانية الوصول في Wardline 2157. إذا واجهتم أي عوائق في إمكانية الوصول أو كنتم بحاجة إلى مساعدة، يُرجى التواصل مع فريق الدعم لدينا:",
                                      "close":  "إغلاق البيان"
                                  },
                "auth":  {
@@ -4619,7 +4619,7 @@
                                 "skip":  "انتقل إلى المحتوى",
                                 "close":  "إغلاق",
                                 "releaseQ":  "متى ستتوفر اللعبة؟",
-                                "releaseA":  "Axiom Force قيد التطوير. لم يُعلن عن موعد إصدارها.",
+                                "releaseA":  "Wardline 2157 قيد التطوير. لم يُعلن عن موعد إصدارها.",
                                 "platformsQ":  "على أي منصات ستصدر اللعبة؟",
                                 "platformsA":  "لم يتم تأكيد منصات الإصدار بعد.",
                                 "accountQ":  "ما فائدة الحساب؟",
@@ -4741,7 +4741,7 @@
                               "logout":  "登出"
                           },
                   "hero":  {
-                               "title_line1":  "AXIOM FORCE",
+                               "title_line1":  "WARDLINE 2157",
                                "description":  "一款以2157年的洛杉磯為背景的2D動作平台遊戲。"
                            },
                   "modal":  {
@@ -4870,7 +4870,7 @@
                   "accessibility":  {
                                         "title":  "無障礙聲明",
                                         "commitment_title":  "// 我们的承諾",
-                                        "commitment_text":  "Axiom Force 致力于确保残障人士的無障礙数字体验。我们不断改进面向所有人的使用者体验，并应用相关的無障礙标准（WCAG 2.1 AA 级）。",
+                                        "commitment_text":  "Wardline 2157 致力于确保残障人士的無障礙数字体验。我们不断改进面向所有人的使用者体验，并应用相关的無障礙标准（WCAG 2.1 AA 级）。",
                                         "features_title":  "// 無障礙功能",
                                         "feature_keyboard_title":  "鍵盤導航：",
                                         "feature_keyboard_desc":  "整个网站和游戏UI均支援完整的鍵盤無障礙操作，具备清晰的焦点指示器和自定义快捷键。",
@@ -4881,9 +4881,9 @@
                                         "feature_screen_reader_title":  "螢幕閱讀器支援：",
                                         "feature_screen_reader_desc":  "采用语义化 HTML5 元素、游戏图形的描述性替代文本（alt）以及 ARIA 标签构建。",
                                         "conformance_title":  "// 符合性狀態",
-                                        "conformance_text":  "网页内容無障礙指南 (WCAG) 规定了设计人员和开发人员改善残障人士無障礙体验的要求。Axiom Force 部分符合 WCAG 2.1 AA 级标准。",
+                                        "conformance_text":  "网页内容無障礙指南 (WCAG) 规定了设计人员和开发人员改善残障人士無障礙体验的要求。Wardline 2157 部分符合 WCAG 2.1 AA 级标准。",
                                         "feedback_title":  "// 意見反應与支援",
-                                        "feedback_text":  "我们欢迎您对 Axiom Force 的無障礙功能提出宝贵意见。如果您遇到無障礙障碍或需要帮助，請联系我们的支援团队：",
+                                        "feedback_text":  "我们欢迎您对 Wardline 2157 的無障礙功能提出宝贵意见。如果您遇到無障礙障碍或需要帮助，請联系我们的支援团队：",
                                         "close":  "關閉聲明"
                                     },
                   "auth":  {
@@ -4982,7 +4982,7 @@
                                    "skip":  "跳至主要內容",
                                    "close":  "關閉",
                                    "releaseQ":  "遊戲何時推出？",
-                                   "releaseA":  "Axiom Force正在開發中，尚未公布發售日期。",
+                                   "releaseA":  "Wardline 2157正在開發中，尚未公布發售日期。",
                                    "platformsQ":  "遊戲將在哪些平台推出？",
                                    "platformsA":  "發行平台尚未確定。",
                                    "accountQ":  "帳號有什麼用途？",
@@ -5104,7 +5104,7 @@
                            "logout":  "ĐĂNG XUẤT"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Trò chơi hành động đi cảnh 2D lấy bối cảnh Los Angeles năm 2157."
                         },
                "modal":  {
@@ -5233,7 +5233,7 @@
                "accessibility":  {
                                      "title":  "Tuyên Bố Về Khả Năng Tiếp Cận",
                                      "commitment_title":  "// Cam Kết Của Chúng Tôi",
-                                     "commitment_text":  "Axiom Force cam kết đảm bảo khả năng tiếp cận kỹ thuật số cho người khuyết tật. Chúng tôi liên tục cải thiện trải nghiệm người dùng cho tất cả mọi người và áp dụng các tiêu chuẩn tiếp cận liên quan (WCAG 2.1 Cấp độ AA).",
+                                     "commitment_text":  "Wardline 2157 cam kết đảm bảo khả năng tiếp cận kỹ thuật số cho người khuyết tật. Chúng tôi liên tục cải thiện trải nghiệm người dùng cho tất cả mọi người và áp dụng các tiêu chuẩn tiếp cận liên quan (WCAG 2.1 Cấp độ AA).",
                                      "features_title":  "// Tính Năng Tiếp Cận",
                                      "feature_keyboard_title":  "Điều Hướng Bàn Phím:",
                                      "feature_keyboard_desc":  "Hỗ trợ đầy đủ phím bấm trên trang web và giao diện game với chỉ báo tiêu điểm rõ ràng và tùy biến phím tiện lợi.",
@@ -5244,9 +5244,9 @@
                                      "feature_screen_reader_title":  "Tương Thích Trình Đọc Màn Hình:",
                                      "feature_screen_reader_desc":  "Cấu trúc với các phần tử HTML5 ngữ nghĩa, văn bản thay thế chi tiết cho hình ảnh và nhãn ARIA.",
                                      "conformance_title":  "// Trạng Thái Tuân Thủ",
-                                     "conformance_text":  "Hướng dẫn Tiếp cận Nội dung Web (WCAG) xác định các yêu cầu dành cho nhà thiết kế và nhà phát triển. Axiom Force tuân thủ một phần các tiêu chuẩn WCAG 2.1 Cấp độ AA.",
+                                     "conformance_text":  "Hướng dẫn Tiếp cận Nội dung Web (WCAG) xác định các yêu cầu dành cho nhà thiết kế và nhà phát triển. Wardline 2157 tuân thủ một phần các tiêu chuẩn WCAG 2.1 Cấp độ AA.",
                                      "feedback_title":  "// Phản Hồi \u0026 Hỗ Trợ",
-                                     "feedback_text":  "Chúng tôi hoan nghênh phản hồi của bạn về khả năng tiếp cận của Axiom Force. Vui lòng liên hệ đội ngũ hỗ trợ của chúng tôi:",
+                                     "feedback_text":  "Chúng tôi hoan nghênh phản hồi của bạn về khả năng tiếp cận của Wardline 2157. Vui lòng liên hệ đội ngũ hỗ trợ của chúng tôi:",
                                      "close":  "Đóng Tuyên Bố"
                                  },
                "auth":  {
@@ -5345,7 +5345,7 @@
                                 "skip":  "Chuyển đến nội dung",
                                 "close":  "Đóng",
                                 "releaseQ":  "Khi nào trò chơi sẽ được phát hành?",
-                                "releaseA":  "Axiom Force đang được phát triển. Ngày phát hành chưa được công bố.",
+                                "releaseA":  "Wardline 2157 đang được phát triển. Ngày phát hành chưa được công bố.",
                                 "platformsQ":  "Trò chơi sẽ phát hành trên những nền tảng nào?",
                                 "platformsA":  "Các nền tảng phát hành chưa được xác nhận.",
                                 "accountQ":  "Tài khoản dùng để làm gì?",
@@ -5467,7 +5467,7 @@
                            "logout":  "KELUAR"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "Game platform aksi 2D yang berlatar di Los Angeles pada tahun 2157."
                         },
                "modal":  {
@@ -5596,7 +5596,7 @@
                "accessibility":  {
                                      "title":  "Pernyataan Aksesibilitas",
                                      "commitment_title":  "// Komitmen Kami",
-                                     "commitment_text":  "Axiom Force berkomitmen untuk memastikan aksesibilitas digital bagi penyandang disabilitas. Kami terus meningkatkan pengalaman pengguna dan menerapkan standar aksesibilitas yang relevan (WCAG 2.1 Level AA).",
+                                     "commitment_text":  "Wardline 2157 berkomitmen untuk memastikan aksesibilitas digital bagi penyandang disabilitas. Kami terus meningkatkan pengalaman pengguna dan menerapkan standar aksesibilitas yang relevan (WCAG 2.1 Level AA).",
                                      "features_title":  "// Fitur Aksesibilitas",
                                      "feature_keyboard_title":  "Navigasi Keyboard:",
                                      "feature_keyboard_desc":  "Aksesibilitas keyboard penuh di situs web dan UI game dengan indikator fokus yang jelas dan pemetaan tombol yang dapat disesuaikan.",
@@ -5607,9 +5607,9 @@
                                      "feature_screen_reader_title":  "Dukungan Pembaca Layar:",
                                      "feature_screen_reader_desc":  "Terstruktur dengan elemen HTML5 semantik, teks alternatif deskriptif untuk gambar game, dan label ARIA.",
                                      "conformance_title":  "// Status Kepatuhan",
-                                     "conformance_text":  "Pedoman Aksesibilitas Konten Web (WCAG) mendefinisikan persyaratan aksesibilitas. Axiom Force sebagian mematuhi standar WCAG 2.1 Level AA.",
+                                     "conformance_text":  "Pedoman Aksesibilitas Konten Web (WCAG) mendefinisikan persyaratan aksesibilitas. Wardline 2157 sebagian mematuhi standar WCAG 2.1 Level AA.",
                                      "feedback_title":  "// Masukan \u0026 Dukungan",
-                                     "feedback_text":  "Kami menyambut masukan Anda tentang aksesibilitas Axiom Force. Silakan hubungi tim dukungan kami:",
+                                     "feedback_text":  "Kami menyambut masukan Anda tentang aksesibilitas Wardline 2157. Silakan hubungi tim dukungan kami:",
                                      "close":  "Tutup Pernyataan"
                                  },
                "auth":  {
@@ -5708,7 +5708,7 @@
                                 "skip":  "Lewati ke konten",
                                 "close":  "Tutup",
                                 "releaseQ":  "Kapan game akan tersedia?",
-                                "releaseA":  "Axiom Force sedang dikembangkan. Tanggal rilis belum diumumkan.",
+                                "releaseA":  "Wardline 2157 sedang dikembangkan. Tanggal rilis belum diumumkan.",
                                 "platformsQ":  "Di platform apa game akan dirilis?",
                                 "platformsA":  "Platform rilis belum dikonfirmasi.",
                                 "accountQ":  "Apa kegunaan akun?",
@@ -5830,7 +5830,7 @@
                            "logout":  "ออกจากระบบ"
                        },
                "hero":  {
-                            "title_line1":  "AXIOM FORCE",
+                            "title_line1":  "WARDLINE 2157",
                             "description":  "เกมแอ็กชันแพลตฟอร์ม 2 มิติที่มีฉากเป็นลอสแอนเจลิสในปี 2157"
                         },
                "modal":  {
@@ -5959,7 +5959,7 @@
                "accessibility":  {
                                      "title":  "คำแถลงการเข้าถึงข้อมูล",
                                      "commitment_title":  "// ความมุ่งมั่นของเรา",
-                                     "commitment_text":  "Axiom Force มุ่งมั่นที่จะสร้างความมั่นใจในการเข้าถึงดิจิทัลสำหรับผู้พิการ เราปรับปรุงประสบการณ์การใช้งานอย่างต่อเนื่องตามมาตรฐาน WCAG 2.1 ระดับ AA",
+                                     "commitment_text":  "Wardline 2157 มุ่งมั่นที่จะสร้างความมั่นใจในการเข้าถึงดิจิทัลสำหรับผู้พิการ เราปรับปรุงประสบการณ์การใช้งานอย่างต่อเนื่องตามมาตรฐาน WCAG 2.1 ระดับ AA",
                                      "features_title":  "// คุณสมบัติการเข้าถึง",
                                      "feature_keyboard_title":  "การควบคุมด้วยคีย์บอร์ด:",
                                      "feature_keyboard_desc":  "รองรับคีย์บอร์ดเต็มรูปแบบทั่วทั้งเว็บไซต์และ UI ของเกม พร้อมตัวบ่งชี้โฟกัสที่ชัดเจนและการปรับแต่งปุ่ม",
@@ -5970,9 +5970,9 @@
                                      "feature_screen_reader_title":  "รองรับโปรแกรมอ่านหน้าจอ:",
                                      "feature_screen_reader_desc":  "สร้างด้วยโครงสร้าง HTML5 เชิงความหมาย พร้อมข้อความกำกับรูปภาพและป้ายกำกับ ARIA",
                                      "conformance_title":  "// สถานะความสอดคล้อง",
-                                     "conformance_text":  "Axiom Force สอดคล้องบางส่วนกับมาตรฐาน WCAG 2.1 ระดับ AA",
+                                     "conformance_text":  "Wardline 2157 สอดคล้องบางส่วนกับมาตรฐาน WCAG 2.1 ระดับ AA",
                                      "feedback_title":  "// ข้อเสนอแนะและการสนับสนุน",
-                                     "feedback_text":  "เรายินดีรับฟังความคิดเห็นของคุณเกี่ยวกับการเข้าถึงของ Axiom Force โปรดติดต่อทีมสนับสนุนของเรา:",
+                                     "feedback_text":  "เรายินดีรับฟังความคิดเห็นของคุณเกี่ยวกับการเข้าถึงของ Wardline 2157 โปรดติดต่อทีมสนับสนุนของเรา:",
                                      "close":  "ปิดคำแถลง"
                                  },
                "auth":  {
@@ -6071,7 +6071,7 @@
                                 "skip":  "ข้ามไปยังเนื้อหา",
                                 "close":  "ปิด",
                                 "releaseQ":  "เกมจะเปิดให้เล่นเมื่อใด?",
-                                "releaseA":  "Axiom Force อยู่ระหว่างการพัฒนา ยังไม่มีการประกาศวันวางจำหน่าย",
+                                "releaseA":  "Wardline 2157 อยู่ระหว่างการพัฒนา ยังไม่มีการประกาศวันวางจำหน่าย",
                                 "platformsQ":  "เกมจะวางจำหน่ายบนแพลตฟอร์มใดบ้าง?",
                                 "platformsA":  "ยังไม่ได้ยืนยันแพลตฟอร์มที่จะวางจำหน่าย",
                                 "accountQ":  "บัญชีใช้ทำอะไร?",

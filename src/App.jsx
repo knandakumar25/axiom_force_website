@@ -38,7 +38,7 @@ function MainLayout() {
     const titleKey = ({ 'tech-hub': 'development', login: 'login', account: 'account' })[page] || page;
     const title = page === 'design-system' ? t('nav.design_system') : t(`showcase.${titleKey}`, t('showcase.account'));
     const game = page === 'games' ? gameTitles[location.pathname.split('/')[3]] : null;
-    document.title = game || `${title} | AXIOM FORCE`;
+    document.title = game || `${title} | WARDLINE 2157`;
     if (previousPath.current !== location.pathname) {
       document.getElementById('main-content')?.focus();
       window.scrollTo(0, 0);

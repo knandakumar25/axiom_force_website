@@ -54,7 +54,7 @@ export default function Hero({ bgImage }) {
       <div className="hero__bg">
         <img
           src={bgImage}
-          alt="Cyber City Dusk - Axiom Force world"
+          alt="Cyber City Dusk - Wardline 2157 world"
           className="hero__bg-img"
         />
         <div className="hero__bg-gradient" />
@@ -90,7 +90,7 @@ export default function Hero({ bgImage }) {
           <h1 className="sr-only">{t('hero.title_line1')} {t('hero.title_line2_prefix')}{t('hero.title_line2_highlight')}</h1>
           <TitleLogo
             lang={i18n.language}
-            alt="AXIOM FORCE Logo"
+            alt="WARDLINE 2157 Logo"
             className="w-full max-w-[680px] h-auto object-contain drop-shadow-[0_0_35px_rgba(0,243,255,0.9)] select-none transition-all duration-300"
             textClassName="text-4xl md:text-6xl"
             fetchPriority="high"

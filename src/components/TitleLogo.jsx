@@ -15,7 +15,7 @@ import { getTitleLogoPath } from '../translations/titleLogo';
  * @param {string} [props.fetchPriority] - Optional fetchpriority hint for the image.
  * @returns {JSX.Element} The image, or the text title when the image is missing.
  */
-export default function TitleLogo({ lang, alt = 'AXIOM FORCE', className = '', textClassName = 'text-xl', fetchPriority }) {
+export default function TitleLogo({ lang, alt = 'WARDLINE 2157', className = '', textClassName = 'text-xl', fetchPriority }) {
   const src = getTitleLogoPath(lang);
   // Remember which file failed, not just that one did: a language change points at a different
   // file, which may exist, so the image is tried again without resetting state in an effect.
@@ -26,7 +26,7 @@ export default function TitleLogo({ lang, alt = 'AXIOM FORCE', className = '', t
       <span
         className={`font-mono font-bold uppercase tracking-[0.2em] text-primary-container drop-shadow-[0_0_12px_rgba(0,243,255,0.7)] select-none whitespace-nowrap ${textClassName}`}
       >
-        AXIOM FORCE
+        WARDLINE 2157
       </span>
     );
   }
