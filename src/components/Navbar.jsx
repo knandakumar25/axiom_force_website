@@ -35,7 +35,7 @@ export default function Navbar() {
           {t(`showcase.${key}`)}
         </NavLink>
       ))}
-      <NavLink to={`${base}/games/drift-circuit`}>{gameTitles['drift-circuit']}</NavLink>
+      <NavLink to={`${base}/games/circuit-2157`}>{gameTitles['circuit-2157']}</NavLink>
     </>
   );
 

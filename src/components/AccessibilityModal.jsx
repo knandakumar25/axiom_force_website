@@ -99,7 +99,7 @@ export default function AccessibilityModal({ isOpen, onClose }) {
               {t('accessibility.feedback_text', 'We welcome your feedback on the accessibility of Wardline 2157. If you encounter accessibility barriers or need assistance, please contact our support team:')}
             </p>
             <div className="mt-3 p-3 bg-primary-container/10 border border-primary-container/30 rounded text-sm font-mono text-primary-container">
-              Email: accessibility@axiomforce-game.com
+              Email: accessibility@wardline2157.com
             </div>
           </section>
         </div>

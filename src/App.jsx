@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { LanguageProvider, useLanguage } from './translations/LanguageContext';
 import LanguageModal from './translations/LanguageModal';
@@ -28,6 +28,11 @@ function LocaleRedirect() {
   return <Navigate to={`/${currentLocale}`} replace />;
 }
 
+function GameRedirect({ slug }) {
+  const { locale } = useParams();
+  return <Navigate to={`/${locale}/games/${slug}`} replace />;
+}
+
 function MainLayout() {
   const location = useLocation();
   const { t, i18n } = useTranslation();
@@ -53,8 +58,10 @@ function MainLayout() {
         <Routes>
           <Route path="/" element={<LocaleRedirect />} />
           <Route path="/:locale" element={<Home />} />
-          <Route path="/:locale/games/axiom-force" element={<AxiomForceGame />} />
-          <Route path="/:locale/games/drift-circuit" element={<DriftCircuitGame />} />
+          <Route path="/:locale/games/wardline-2157" element={<AxiomForceGame />} />
+          <Route path="/:locale/games/circuit-2157" element={<DriftCircuitGame />} />
+          <Route path="/:locale/games/axiom-force" element={<GameRedirect slug="wardline-2157" />} />
+          <Route path="/:locale/games/drift-circuit" element={<GameRedirect slug="circuit-2157" />} />
           <Route path="/:locale/gameplay" element={<Gameplay />} />
           <Route path="/:locale/squad" element={<Squad />} />
           <Route path="/:locale/tech-hub" element={<TechHub />} />

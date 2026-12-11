@@ -1,4 +1,4 @@
-/** Shared home links and dedicated pages for the two Axiom Force games. */
+/** Shared home links and dedicated pages for the two Wardline games. */
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLocalePath } from '../components/Showcase';
@@ -65,7 +65,7 @@ export function AxiomForceGame() {
   return <div className="showcase-page home-content">
     <header className="game-overview">
       <p className="eyebrow">{t('showcase.inDevelopment')} · 2157</p>
-      <h1>{gameTitles['axiom-force']}</h1>
+      <h1>{gameTitles['wardline-2157']}</h1>
       <p>{t('showcase.intro')}</p>
       <div className="actions">
         <Link className="button" to={`${base}/gameplay`}>{t('showcase.explore')}</Link>
@@ -85,7 +85,7 @@ export function DriftCircuitGame() {
   return <div className="showcase-page home-content">
     <header className="game-overview">
       <p className="eyebrow">{t('showcase.inDevelopment')} · 2157</p>
-      <h1>{gameTitles['drift-circuit']}</h1>
+      <h1>{gameTitles['circuit-2157']}</h1>
       <div lang="en" dir="ltr" className="racing-copy">
         <p>A 3D arcade kart racer set in Los Angeles in 2157. Drift to build boost, choose shortcuts, and time your power-ups.</p>
         <p>A playable prototype is in development, with 48 circuits in ten cups, including a World Tour of real-world cities, time trials with ghosts, quick races, split screen for up to four players, and early online rooms. There is no public download yet.</p>
